@@ -41,4 +41,25 @@ window.GALLERY_ITEMS = [
     description: "Fryer product image.",
     image: `./assets/images/air-fryer-0${i + 1}.png`,
   })),
+  ...Array.from({ length: 10 }, (_, i) => ({
+    id: `starflow-pick-logo-${String(i + 2).padStart(2, "0")}`,
+    title: `挑选 Logo ${String(i + 2).padStart(2, "0")}`,
+    type: "Starflow(挑选 Logo)",
+    description: "image挑选_logo product image.",
+    image: `./assets/images/starflow-pick-logo-${String(i + 2).padStart(2, "0")}.png`,
+  })),
+  ...Array.from({ length: 10 }, (_, i) => ({
+    id: `starflow-pink-logo-${String(i + 2).padStart(2, "0")}`,
+    title: `粉色 Logo ${String(i + 2).padStart(2, "0")}`,
+    type: "Starflow(粉色 Logo)",
+    description: "image粉色_logo product image.",
+    image: `./assets/images/starflow-pink-logo-${String(i + 2).padStart(2, "0")}.png`,
+  })),
+  ...Array.from({ length: 10 }, (_, i) => ({
+    id: `starflow-black-logo-${String(i + 2).padStart(2, "0")}`,
+    title: `黑色 Logo ${String(i + 2).padStart(2, "0")}`,
+    type: "Starflow(黑色 Logo)",
+    description: "image黑色_logo product image.",
+    image: `./assets/images/starflow-black-logo-${String(i + 2).padStart(2, "0")}.png`,
+  })),
 ];
