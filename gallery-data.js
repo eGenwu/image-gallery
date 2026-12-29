@@ -62,4 +62,18 @@ window.GALLERY_ITEMS = [
     description: "image黑色_logo product image.",
     image: `./assets/images/starflow-black-logo-${String(i + 2).padStart(2, "0")}.png`,
   })),
+  ...[1, 2, 3, 5, 6, 7, 8, 9, 10].map((n) => ({
+    id: `starflow-hdmi-logo-${String(n).padStart(2, "0")}`,
+    title: `HDMI Logo ${String(n).padStart(2, "0")}`,
+    type: "Starflow(HDMI Logo)",
+    description: "iamge HDMI_logo product image.",
+    image: `./assets/images/starflow-hdmi-logo-${String(n).padStart(2, "0")}.png`,
+  })),
+  ...Array.from({ length: 9 }, (_, i) => ({
+    id: `starflow-warming-mat-logo-${String(i + 1).padStart(2, "0")}`,
+    title: `暖食垫 Logo ${String(i + 1).padStart(2, "0")}`,
+    type: "Starflow(暖食垫 Logo)",
+    description: "image 暖食垫_logo product image.",
+    image: `./assets/images/starflow-warming-mat-logo-${String(i + 1).padStart(2, "0")}.png`,
+  })),
 ];
